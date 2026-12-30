@@ -1,15 +1,33 @@
-# InSpatio-World
+<h1 align="center">InSpatio-World</h1>
 
-**SIGGRAPH Asia 2026**
+<p align="center">
+  Official implementation of <strong>Star4D: Real-Time Interactive 4D Scene Generation<br>
+  via Spatiotemporal Autoregressive Modeling</strong> (<strong>SIGGRAPH Asia 2026</strong>).
+</p>
 
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-Model-yellow?logo=huggingface)](https://huggingface.co/inspatio/world)
-[![Project Page](https://img.shields.io/badge/Project-Page-green)](https://inspatio.github.io/inspatio-world/)
-[![License](https://img.shields.io/badge/License-Apache--2.0-orange)](https://github.com/inspatio/inspatio-world/blob/main/LICENSE)
-[![arXiv](https://img.shields.io/badge/arXiv-2604.07209-b31b1b)](https://arxiv.org/abs/2604.07209)
-[![Paper](https://img.shields.io/badge/Paper-ACM-blue)](https://doi.org/10.1145/3829340.3842232)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-blue?logo=googlechrome&logoColor=white)](https://world.inspatio.com/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/SyyjR3Z57w)
-[![Papers with Code: SOTA on WorldScore](https://paperswithcode.co/api/v1/papers/2604.07209/leaderboard-badge.svg?eval=15861&live=1)](https://paperswithcode.co/benchmark/worldscore?task=world-models&eval=15861)
+<p align="center">
+  <a href="https://inspatio.github.io/inspatio-world/"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
+  <a href="https://huggingface.co/inspatio/world"><img src="https://img.shields.io/badge/HuggingFace-Model-yellow?logo=huggingface" alt="HuggingFace"></a>
+  <a href="https://arxiv.org/abs/2604.07209"><img src="https://img.shields.io/badge/arXiv-2604.07209-b31b1b" alt="arXiv"></a>
+  <a href="https://doi.org/10.1145/3829340.3842232"><img src="https://img.shields.io/badge/Paper-ACM-blue" alt="Paper"></a>
+  <a href="https://world.inspatio.com/"><img src="https://img.shields.io/badge/Live-Demo-blue?logo=googlechrome&amp;logoColor=white" alt="Live Demo"></a>
+  <br>
+  <a href="https://discord.gg/SyyjR3Z57w"><img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&amp;logoColor=white" alt="Discord"></a>
+  <a href="https://github.com/inspatio/inspatio-world/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-orange" alt="License"></a>
+  <a href="https://paperswithcode.co/benchmark/worldscore?task=world-models&amp;eval=15861"><img src="https://paperswithcode.co/api/v1/papers/2604.07209/leaderboard-badge.svg?eval=15861&amp;live=1" alt="WorldScore leaderboard"></a>
+</p>
+
+<p align="center">
+  <a href="https://inspatio.github.io/inspatio-world/"><img src="assets/teaser.jpg" width="100%" alt="Star4D generates new views from a single video, with examples of camera motion, temporal control, physical realism, robotic manipulation, and autonomous driving."></a>
+</p>
+
+**Star4D** turns a single reference video into an interactive 4D scene. You can explore the scene in real time along a custom camera path and freeze the action while the camera keeps moving.
+
+## Updates
+
+- **2026-11-30**: Star4D was published in the **SIGGRAPH Asia 2026 Conference Papers**.
+- **2026-04-08**: We submitted the InSpatio-World preprint to arXiv.
+- **2026-03**: We released the inference code and model weights.
 
 ## Requirements
 
