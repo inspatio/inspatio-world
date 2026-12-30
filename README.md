@@ -21,8 +21,6 @@
   <a href="https://inspatio.github.io/inspatio-world/"><img src="assets/teaser.jpg" width="100%" alt="InSpatio-World generates new views from a single video, with examples of camera motion, temporal control, physical realism, robotic manipulation, and autonomous driving."></a>
 </p>
 
-**Star4D** turns a single reference video into an interactive 4D scene. You can explore the scene in real time along a custom camera path and freeze the action while the camera keeps moving.
-
 ## Updates
 
 - **2026-07-19**: Star4D was accepted to **SIGGRAPH Asia 2026**.
