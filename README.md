@@ -18,15 +18,14 @@
 </p>
 
 <p align="center">
-  <a href="https://inspatio.github.io/inspatio-world/"><img src="assets/teaser.jpg" width="100%" alt="Star4D generates new views from a single video, with examples of camera motion, temporal control, physical realism, robotic manipulation, and autonomous driving."></a>
+  <a href="https://inspatio.github.io/inspatio-world/"><img src="assets/teaser.jpg" width="100%" alt="InSpatio-World generates new views from a single video, with examples of camera motion, temporal control, physical realism, robotic manipulation, and autonomous driving."></a>
 </p>
 
 **Star4D** turns a single reference video into an interactive 4D scene. You can explore the scene in real time along a custom camera path and freeze the action while the camera keeps moving.
 
 ## Updates
 
-- **2026-11-30**: Star4D was published in the **SIGGRAPH Asia 2026 Conference Papers**.
-- **2026-04-08**: We submitted the InSpatio-World preprint to arXiv.
+- **2026-07-19**: Star4D was accepted to **SIGGRAPH Asia 2026**.
 - **2026-03**: We released the inference code and model weights.
 
 ## Requirements
