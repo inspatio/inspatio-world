@@ -214,20 +214,5 @@ You can switch from VAE to TAE to accelerate the process. Furthermore, you can u
 
 This project is licensed under the [Apache-2.0 License](https://github.com/inspatio/inspatio-world/blob/main/LICENSE). Note that this license only applies to code in our library, the dependencies and submodules of which ([Depth-Anything-3](https://github.com/ByteDance-Seed/depth-anything-3), [Florence-2](https://github.com/anyantudre/Florence-2-Vision-Language-Model), [TAEHV](https://github.com/madebyollin/taehv.git)) are separate and individually licensed.
 
----
-
-## Citation
-
-If you use InSpatio-World in your research, please use the following BibTeX entry.
-
-```bibtex
-@misc{inspatio-world,
-    title={INSPATIO-WORLD: A Real-Time 4D World Simulator via Spatiotemporal Autoregressive Modeling},
-    author={InSpatio Team},
-    journal={arXiv preprint arXiv: 2604.07209},
-    year={2026}
-}
-```
-
 ## Acknowledgement
 InSpatio-World utilizes a backbone based on [Wan2.1](https://github.com/Wan-Video/Wan2.1), with its training code referencing [Self-Forcing](https://github.com/guandeh17/Self-Forcing). Additionally, the TAE component for inference speed-up is built upon [TAEV](https://github.com/madebyollin/taehv.git). We sincerely thank the Self-Forcing, Wan and TAEV team for their foundational work and open-source contribution. We also gratefully acknowledge [Depth-Anything-3](https://github.com/ByteDance-Seed/depth-anything-3), [Florence-2](https://github.com/anyantudre/Florence-2-Vision-Language-Model) and [ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster) for their excellent work that inspired and supported this project.
